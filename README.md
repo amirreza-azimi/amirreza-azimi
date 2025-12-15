@@ -3,11 +3,12 @@
 <h1 align="center">Hi 👋, I'm Amirreza</h1>
 <h3 align="center">A web and software developer from Iran</h3>
 
-<p>I'm interested in CLI tools, Shells and web development. I'm currently working on a small search engine and a shell named "caaaaaaaaaat".<p/>
+<p>I'm interested in CLI tools, Shells and web development. I'm currently working on a shell named "caaaaaaaaaat".<p/>
 
-- 🔭 I’m currently working on **a small search engine / a shell**
+  
+- 🔭 I’m currently working on **a shell**
 
-- 🌱 I’m currently learning **rust, tokio**
+- 🌱 I’m currently learning **C, WinApi**
 
 - 📫 How to reach me **masihaazimi4@gmail.com**
 
